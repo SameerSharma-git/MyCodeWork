@@ -1,0 +1,385 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@plugin "@tailwindcss/typography";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-featured-foreground: var(--featured-foreground);
+  --color-featured: var(--featured);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+:root {
+  --radius: 0.625rem;
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0 0);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: oklch(0.205 0 0);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.97 0 0);
+  --secondary-foreground: oklch(0.205 0 0);
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.556 0 0);
+  --featured: oklch(0.7275 0.1697 308.49);
+  --featured-foreground: oklch(0.145 0 0);
+  --accent: oklch(0.97 0 0);
+  --accent-foreground: oklch(0.205 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.922 0 0);
+  --ring: oklch(0.708 0 0);
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: oklch(0.205 0 0);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: oklch(0.145 0 0);
+    --foreground: oklch(0.985 0 0);
+    --card: oklch(0.205 0 0);
+    --card-foreground: oklch(0.985 0 0);
+    --popover: oklch(0.205 0 0);
+    --popover-foreground: oklch(0.985 0 0);
+    --primary: oklch(0.922 0 0);
+    --primary-foreground: oklch(0.205 0 0);
+    --secondary: oklch(0.269 0 0);
+    --secondary-foreground: oklch(0.985 0 0);
+    --muted: oklch(0.269 0 0);
+    --muted-foreground: oklch(0.708 0 0);
+    --featured: oklch(0.654 0.219 308.49);
+    --featured-foreground: oklch(0.985 0 0);
+    --accent: oklch(0.269 0 0);
+    --accent-foreground: oklch(0.985 0 0);
+    --destructive: oklch(0.704 0.191 22.216);
+    --border: oklch(1 0 0 / 10%);
+    --input: oklch(1 0 0 / 15%);
+    --ring: oklch(0.556 0 0);
+    --chart-1: oklch(0.488 0.243 264.376);
+    --chart-2: oklch(0.696 0.17 162.48);
+    --chart-3: oklch(0.769 0.188 70.08);
+    --chart-4: oklch(0.627 0.265 303.9);
+    --chart-5: oklch(0.645 0.246 16.439);
+    --sidebar: oklch(0.205 0 0);
+    --sidebar-foreground: oklch(0.985 0 0);
+    --sidebar-primary: oklch(0.488 0.243 264.376);
+    --sidebar-primary-foreground: oklch(0.985 0 0);
+    --sidebar-accent: oklch(0.269 0 0);
+    --sidebar-accent-foreground: oklch(0.985 0 0);
+    --sidebar-border: oklch(1 0 0 / 10%);
+    --sidebar-ring: oklch(0.556 0 0);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans;
+  }
+  .mdxeditor {
+    @apply overflow-hidden rounded-2xl border border-border bg-background shadow-sm transition-colors;
+  }
+
+  /* =========================
+   Container & Wrapper
+========================= */
+
+  .mdxeditor {
+    @apply rounded-xl border border-border bg-background transition-all duration-200 overflow-hidden;
+  }
+
+  /* Unified focus shadow and ring */
+  .mdxeditor:focus-within {
+    @apply border-ring ring-2 ring-ring/20 outline-none;
+  }
+
+  /* =========================
+   Toolbar
+========================= */
+
+  .mdxeditor-toolbar {
+    @apply sticky top-0 z-20 flex flex-wrap items-center gap-1.5 border-t-0 border-b border-border bg-background/95 px-3 py-1.5 backdrop-blur;
+  }
+
+  /* Toolbar buttons */
+  .mdxeditor-toolbar button {
+    @apply inline-flex h-8 min-w-8 items-center justify-center rounded-md border border-transparent px-2 text-sm font-medium text-muted-foreground transition-colors duration-150 hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring;
+  }
+
+  .mdxeditor-toolbar button[data-active="true"] {
+    @apply bg-accent text-accent-foreground shadow-sm font-semibold;
+  }
+
+  .mdxeditor-toolbar select {
+    @apply h-8 rounded-md border border-input bg-background px-2.5 py-1 text-xs font-medium text-muted-foreground outline-none transition-colors hover:bg-muted/50 focus:border-ring focus:ring-1 focus:ring-ring;
+  }
+  .mdxeditor-popup-container {
+    @apply !z-50;
+  }
+
+  /* =========================
+   Editor Content Area
+========================= */
+
+  .mdxeditor-root-contenteditable {
+    @apply min-h-87.5 px-8 py-6 outline-none;
+  }
+
+  /* Prevent layout breaking while maintaining standard word splits */
+  .mdxeditor-root-contenteditable * {
+    overflow-wrap: anywhere;
+  }
+
+  /* =========================
+   Typography & Base Prose
+========================= */
+
+  .mdxeditor .prose {
+    @apply prose prose-neutral dark:prose-invert max-w-none text-foreground/90;
+  }
+
+  /* Precise Heading Hierarchies */
+  .mdxeditor .prose h1 {
+    @apply mt-6 mb-4 scroll-m-20 text-3xl font-extrabold tracking-tight text-foreground first:mt-0;
+  }
+
+  .mdxeditor .prose h2 {
+    @apply mt-6 mb-3 scroll-m-20 border-b border-border/60 pb-1.5 text-2xl font-semibold tracking-tight text-foreground first:mt-0;
+  }
+
+  .mdxeditor .prose h3 {
+    @apply mt-5 mb-2 text-xl font-semibold tracking-tight text-foreground first:mt-0;
+  }
+
+  .mdxeditor .prose h4 {
+    @apply mt-4 mb-2 text-lg font-semibold text-foreground first:mt-0;
+  }
+
+  /* Paragraph Flow */
+  .mdxeditor .prose p {
+    @apply leading-7 mb-4 last:mb-0;
+  }
+
+  /* Hyperlinks */
+  .mdxeditor .prose a {
+    @apply font-medium text-primary underline underline-offset-4 transition-colors hover:text-primary/80;
+  }
+
+  /* =========================
+   Lists
+========================= */
+
+  .mdxeditor .prose ul {
+    @apply my-3 list-disc pl-6 space-y-1;
+  }
+
+  .mdxeditor .prose ol {
+    @apply my-3 list-decimal pl-6 space-y-1;
+  }
+
+  .mdxeditor .prose li {
+    @apply my-0.5 leading-7 text-foreground/90;
+  }
+
+  /* Resolves nested paragraph margin issues inside lists */
+  .mdxeditor .prose li > p {
+    @apply my-0 inline-block w-full;
+  }
+
+  /* =========================
+   Blockquotes
+========================= */
+
+  .mdxeditor .prose blockquote {
+    @apply my-4 border-l-4 border-primary bg-muted/40 px-4 py-2.5 italic text-muted-foreground rounded-r-md;
+  }
+
+  /* =========================
+   Inline Code Elements
+========================= */
+
+  .mdxeditor .prose code:not(pre code) {
+    @apply rounded bg-muted px-1.5 py-0.5 font-mono text-[0.875em] font-medium text-foreground border border-border/40;
+  }
+
+  /* Removes default prose plugin injected backticks */
+  .mdxeditor .prose code:not(pre code)::before,
+  .mdxeditor .prose code:not(pre code)::after {
+    content: "" !important;
+  }
+
+  /* =========================
+   Preformatted Code Blocks
+========================= */
+
+  .mdxeditor .prose pre {
+    @apply my-5 overflow-x-auto rounded-lg border border-border bg-zinc-950 p-4 font-mono text-sm text-zinc-100 shadow-md dark:bg-zinc-900 dark:border-zinc-800;
+  }
+
+  .mdxeditor .prose pre code {
+    @apply bg-transparent p-0 text-inherit border-none text-[inherit];
+  }
+
+  /* Minimalist code scrollbar */
+  .mdxeditor .prose pre::-webkit-scrollbar {
+    height: 6px;
+  }
+
+  .mdxeditor .prose pre::-webkit-scrollbar-thumb {
+    @apply rounded-full bg-zinc-800 dark:bg-zinc-700;
+  }
+
+  /* =========================
+   Tables
+========================= */
+
+  .mdxeditor .prose table {
+    @apply my-5 w-full table-auto border-collapse text-sm text-left border border-border rounded-lg overflow-hidden;
+  }
+
+  .mdxeditor .prose thead {
+    @apply bg-muted/60 border-b border-border;
+  }
+
+  .mdxeditor .prose th {
+    @apply px-4 py-2.5 font-semibold text-foreground whitespace-nowrap;
+  }
+
+  .mdxeditor .prose td {
+    @apply border-b border-border px-4 py-2.5 align-top text-muted-foreground;
+  }
+
+  .mdxeditor .prose tr:last-child td {
+    @apply border-b-0;
+  }
+
+  /* =========================
+   Media Handling
+========================= */
+
+  .mdxeditor .prose img {
+    @apply my-6 rounded-lg border border-border shadow-sm mx-auto;
+  }
+
+  .mdxeditor .prose img,
+  .mdxeditor .prose video,
+  .mdxeditor .prose iframe {
+    @apply max-w-full h-auto object-cover;
+  }
+
+  /* =========================
+   Horizontal Separators
+========================= */
+
+  .mdxeditor .prose hr {
+    @apply my-6 border-border;
+  }
+
+  /* =========================
+   Selection Highlight
+========================= */
+
+  .mdxeditor ::selection {
+    @apply bg-primary/15 text-foreground;
+  }
+
+  /* =========================
+   Placeholder Text
+========================= */
+
+  .mdxeditor [data-placeholder]::before {
+    @apply pointer-events-none text-muted-foreground/60 not-italic font-normal;
+  }
+
+  /* =========================
+   Mobile Optimization
+========================= */
+
+  @media (max-width: 768px) {
+    .mdxeditor-root-contenteditable {
+      @apply px-5 py-4;
+    }
+
+    .mdxeditor .prose h1 {
+      @apply text-2xl mb-3;
+    }
+
+    .mdxeditor .prose h2 {
+      @apply text-xl mb-2.5;
+    }
+
+    .mdxeditor .prose h3 {
+      @apply text-lg mb-2;
+    }
+
+    .mdxeditor-toolbar {
+      @apply gap-1 px-2 py-1;
+    }
+
+    .mdxeditor-toolbar button {
+      @apply h-7 min-w-7 px-1;
+    }
+  }
+
+  /* Theme */
+  .dark-theme {
+    --basePageBg: var(--muted) !important;
+  }
+}

@@ -1,0 +1,36 @@
+************************************* Invoked: Sun Feb 22 08:54:33 2026
+[0] Arguments: C:\Users\Hp\Desktop\New folder\Sam\c\public\images\msys2-x86_64-20250830.exe
+[28] Operations sanity check succeeded.
+[30] Warning: Cannot create lock file "C:\Users\Hp\AppData\Local\Temp\msys2-x86_64-202508301234865.lock": The process cannot access the file because it is being used by another process.
+ (0x00000020)
+[63] UnableToStart : Unable to start installer : Another msys2-x86_64-20250830 instance is already running. Wait until it finishes, close it, or restart your system.
+************************************* Invoked: Sun Feb 22 08:54:32 2026
+[0] Arguments: C:\Users\Hp\Desktop\New folder\Sam\c\public\images\msys2-x86_64-20250830.exe
+[71] Operations sanity check succeeded.
+[76] Warning: Cannot create lock file "C:\Users\Hp\AppData\Local\Temp\msys2-x86_64-202508301234865.lock": The process cannot access the file because it is being used by another process.
+ (0x00000020)
+[127] UnableToStart : Unable to start installer : Another msys2-x86_64-20250830 instance is already running. Wait until it finishes, close it, or restart your system.
+************************************* Invoked: Sun Feb 22 08:47:36 2026
+[0] Arguments: C:\Users\Hp\Desktop\New folder\Sam\c\public\images\msys2-x86_64-20250830.exe
+[68] Operations sanity check succeeded.
+[72] Warning: Cannot create lock file "C:\Users\Hp\AppData\Local\Temp\msys2-x86_64-202508301234865.lock": The process cannot access the file because it is being used by another process.
+ (0x00000020)
+[272] UnableToStart : Unable to start installer : Another msys2-x86_64-20250830 instance is already running. Wait until it finishes, close it, or restart your system.
+************************************* Invoked: Sun Feb 22 08:47:36 2026
+[0] Arguments: C:\Users\Hp\Desktop\New folder\Sam\c\public\images\msys2-x86_64-20250830.exe
+[84] Operations sanity check succeeded.
+[88] Warning: Cannot create lock file "C:\Users\Hp\AppData\Local\Temp\msys2-x86_64-202508301234865.lock": The process cannot access the file because it is being used by another process.
+ (0x00000020)
+[253] UnableToStart : Unable to start installer : Another msys2-x86_64-20250830 instance is already running. Wait until it finishes, close it, or restart your system.
+************************************* Invoked: Sun Feb 22 08:47:36 2026
+[0] Arguments: C:\Users\Hp\Desktop\New folder\Sam\c\public\images\msys2-x86_64-20250830.exe
+[86] Operations sanity check succeeded.
+[89] Warning: Cannot create lock file "C:\Users\Hp\AppData\Local\Temp\msys2-x86_64-202508301234865.lock": The process cannot access the file because it is being used by another process.
+ (0x00000020)
+[271] UnableToStart : Unable to start installer : Another msys2-x86_64-20250830 instance is already running. Wait until it finishes, close it, or restart your system.
+************************************* Invoked: Sun Feb 22 09:09:47 2026
+[0] Arguments: C:\Users\Hp\Desktop\New folder\Sam\c\public\images\msys2-x86_64-20250830.exe
+[221] Operations sanity check succeeded.
+[223] Warning: Cannot create lock file "C:\Users\Hp\AppData\Local\Temp\msys2-x86_64-202508301234865.lock": The process cannot access the file because it is being used by another process.
+ (0x00000020)
+[267] UnableToStart : Unable to start installer : Another msys2-x86_64-20250830 instance is already running. Wait until it finishes, close it, or restart your system.

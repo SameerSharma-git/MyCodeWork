@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "My First Extension",
+  "version": "1.0",
+  "description": "Trying to do something meaningful.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icons/black-cat.png"
+  },
+  "permissions": ["storage", "tabs", "activeTab"],
+  "host_permissions": ["https://*.youtube.com/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://*.youtube.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}

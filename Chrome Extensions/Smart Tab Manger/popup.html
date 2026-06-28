@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1 class="logo">Smart<span>Tabs</span></h1>
+      <button id="focusModeBtn" title="Toggle Focus Mode">
+        <div class="status-dot"></div>
+        Focus
+      </button>
+    </header>
+
+    <section class="stats-grid">
+      <div class="bento-item memory">
+        <span class="label">RAM Saved</span>
+        <span class="value" id="ramSaved">0MB</span>
+      </div>
+      <div class="bento-item active-tabs">
+        <span class="label">Active</span>
+        <span class="value" id="tabCount">0</span>
+      </div>
+    </section>
+
+    <div class="search-container">
+      <input type="text" id="tabSearch" placeholder="Search tab content...">
+    </div>
+
+    <main id="groupsContainer">
+      <div class="group-placeholder">
+        No active groups. Start browsing to organize!
+      </div>
+    </main>
+
+    <footer>
+      <button class="secondary-btn" id="saveSession">Save Session</button>
+      <button class="primary-btn" id="cleanupDuplicates">Clean Duplicates</button>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
